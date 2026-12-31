@@ -89,7 +89,8 @@ _AstroPaper_ uses Astro's [client-side routing](https://docs.astro.build/en/guid
   data-repo-id="[ENTER REPO ID HERE]"
   data-category="[ENTER CATEGORY NAME HERE]"
   data-category-id="[ENTER CATEGORY ID HERE]"
-  data-astro-rerun></script>
+  data-astro-rerun
+></script>
 ```
 
 And it's done! You have successfully integrated comments in _AstroPaper_!

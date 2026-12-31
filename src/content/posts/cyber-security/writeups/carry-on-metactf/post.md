@@ -27,7 +27,7 @@ coverImage:
 ## Statement
 
 > Someone tried to walk something sensitive out of the facility last night on a USB stick. It held one file, a plan of the security screening hall, and nothing about that looked out of place. The drawing is genuine and opens exactly as it should, which is why it very nearly worked.<br />
-The file is heavier than the picture it shows. Work out what gave it away, and what they were carrying.<br /><br />
+> The file is heavier than the picture it shows. Work out what gave it away, and what they were carrying.<br /><br />
 > [Challenge File](https://app.skillbit.com/api/v1/attachments/eyJhIjoiYXR0IiwiZXhwIjoxNzk2MjExNjc4LCJrIjoiY2Fycnktb24uemlwIiwidSI6OTM4NDh9e165476990f649bc3f9f87ade966d24e/carry-on.zip)
 
 ## Initial Understanding
