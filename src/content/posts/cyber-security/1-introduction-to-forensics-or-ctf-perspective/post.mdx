@@ -1,0 +1,71 @@
+---
+pubDatetime: 2026-12-31T13:29:26+06:00
+title: "1. Introduction to Forensics | CTF Perspective"
+featured: true
+draft: false
+tags:
+  - cyber-security
+  - ctf
+  - forensics
+description: "Draft post about 1. Introduction to Forensics | CTF Perspective."
+---
+
+Forensics is a CTF category that focuses on analyzing digital evidence to solve challenges. It involves examining files, memory dumps, network traffic, and other digital artifacts to uncover hidden information or recover deleted data. In this post, we will explore the basics of forensics from a CTF perspective, including common tools and techniques used in competitions.
+
+## Types of problems in Forensics CTFs:
+1. [File Analysis](#file-analysis): Challenges that require analyzing files to extract hidden information or metadata.
+2. [Memory Forensics](#memory-forensics): Challenges that involve analyzing memory dumps to recover sensitive information or understand program
+  behavior.
+3. [Network Forensics](#network-forensics): Challenges that require analyzing network traffic captures to identify malicious activity or extract data.
+4. [Steganography](#steganography): Challenges that involve hiding information within files, images, or other media
+5. [Data Recovery](#data-recovery): Challenges that require recovering deleted or corrupted data from storage devices.
+
+## File Analysis
+File analysis challenges often involve examining various file formats, such as images, documents, or executables, to extract hidden information or metadata.
+
+### What is Metadata?
+Metadata is data that provides information about other data. In the context of file analysis, metadata can include information such as file creation date, modification date, author, and other attributes that can provide insights into the file's origin or history.
+For example, analyzing the metadata of an image file may reveal the camera model used to take the photo, the date and time it was taken, and even GPS coordinates if location data is embedded.
+
+### A glimpse of File extension and its significance in Forensics
+File extensions indicate the type of file and can provide clues about its contents. For example, a `.jpg` file is typically an image, while a `.docx` file is a Microsoft Word document. However, file extensions can be misleading, as files can be renamed or disguised to hide their true nature. Forensic investigators often analyze the file's header or magic number to determine its actual format, regardless of its extension. This can help identify potentially malicious files or uncover hidden information.
+
+### What is a Magic Number?
+A magic number is a unique sequence of bytes at the beginning of a file that identifies its format. For example, the magic number for a PNG image file is `89 50 4E 47 0D 0A 1A 0A`, while the magic number for a PDF document is `25 50 44 46`. By examining the magic number, forensic investigators can determine the true file type, even if the file extension has been changed or is misleading.
+
+### What is embedded files?
+Embedded files are files that are contained within another file. For example, a PDF document may contain embedded images or other documents. In forensics, analyzing embedded files can reveal hidden information or malicious content that may not be immediately visible. Tools like `binwalk` can be used to extract and analyze embedded files from various file formats.
+
+Common tools used for file analysis include:
+- `binwalk`: A tool for analyzing binary files and extracting embedded files or data.
+- `exiftool`: A tool for reading and writing metadata in files, especially images.
+
+## Memory Forensics
+Memory forensics challenges involve analyzing memory dumps to recover sensitive information or understand program behavior. Common tools used for memory forensics include:
+- `Volatility`: An open-source framework for analyzing memory dumps and extracting information about running processes, network connections, and more.
+- `Rekall`: Another open-source memory forensics framework that provides similar functionality to Volatility.
+
+## Network Forensics
+Network forensics challenges require analyzing network traffic captures to identify malicious activity or extract data.
+
+### What is Network Traffic Capture?
+Network traffic capture involves intercepting and recording data packets transmitted over a network. This can be done using tools like Wireshark or tcpdump, which allow forensic investigators to analyze the captured traffic for signs of malicious activity, data exfiltration, or other relevant information. By examining the captured packets, investigators can reconstruct network sessions, identify communication patterns, and uncover hidden data.
+
+### How can one capture another person's network traffic?
+Capturing another person's network traffic without their consent is illegal and unethical. However, in a controlled environment, such as a CTF competition or a lab setup, participants can capture network traffic for analysis using tools like Wireshark or tcpdump. It is important to always obtain proper authorization before capturing network traffic in real-world scenarios to avoid legal consequences and respect privacy.
+However, in a controlled environment, such as a CTF competition or a lab setup, participants can legally capture network traffic for analysis using tools like Wireshark or tcpdump. It is possible via a network monitoring setup, where the participant has access to the network infrastructure and can capture packets transmitted over the network. This can be done using a network tap, port mirroring, or by configuring a network switch to send a copy of the traffic to a monitoring device.
+
+Common tools used for network forensics include:
+- `Wireshark`: A popular network protocol analyzer that allows users to capture and inspect network traffic in real-time or from saved capture files.
+- `tcpdump`: A command-line packet analyzer that allows users to capture and analyze network traffic.
+
+## Steganography
+Steganography challenges involve hiding information within files, images, or other media. Participants must uncover the hidden information using various techniques and tools. Common tools used for steganography include:
+- `steghide`: A command-line tool for embedding and extracting hidden data within various file formats, such as images and audio files.
+- `stegsolve`: A tool for analyzing images and uncovering hidden information through various filters and transformations.
+- `zsteg`: A tool for detecting and extracting hidden data from images, particularly those using LSB (Least Significant Bit) steganography.
+
+## Data Recovery
+Data recovery challenges require recovering deleted or corrupted data from storage devices. Participants must use various techniques and tools to recover lost information. Common tools used for data recovery include:
+- `TestDisk`: An open-source data recovery tool that can recover lost partitions and repair corrupted file systems.
+- `PhotoRec`: A companion tool to TestDisk that specializes in recovering lost files from various storage devices, including hard drives, memory cards, and USB drives.
