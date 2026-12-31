@@ -16,6 +16,7 @@ import BackButton from "./_components/BackButton.astro";
 import BackToTopButton from "./_components/BackToTopButton.astro";
 import AdjacentPostNav from "./_components/AdjacentPostNav.astro";
 import PostToc from "./_components/PostToc.astro";
+import PostEnd from "@/custom/PostEnd.astro";
 import { useTranslations } from "@/i18n";
 import config from "@/config";
 
@@ -196,6 +197,10 @@ const ogImage = ogImageUrl
       </div>
 
       <ShareLinks />
+    </div>
+
+    <div data-pagefind-ignore>
+      <PostEnd {post} />
     </div>
 
     <hr class="my-8 border-dashed" />
