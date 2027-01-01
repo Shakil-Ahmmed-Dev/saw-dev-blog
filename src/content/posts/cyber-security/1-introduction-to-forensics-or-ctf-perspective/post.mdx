@@ -37,8 +37,8 @@ A magic number is a unique sequence of bytes at the beginning of a file that ide
 Embedded files are files that are contained within another file. For example, a PDF document may contain embedded images or other documents. In forensics, analyzing embedded files can reveal hidden information or malicious content that may not be immediately visible. Tools like `binwalk` can be used to extract and analyze embedded files from various file formats.
 
 Common tools used for file analysis include:
-- `binwalk`: A tool for analyzing binary files and extracting embedded files or data.
-- `exiftool`: A tool for reading and writing metadata in files, especially images.
+- `binwalk`: A tool for analyzing binary files and extracting embedded files or data. [TLDR Page](https://tldr.inbrowser.app/pages/common/binwalk)
+- `exiftool`: A tool for reading and writing metadata in files, especially images. [TLDR Page](https://tldr.inbrowser.app/pages/common/exiftool)
 
 ## Memory Forensics
 Memory forensics challenges involve analyzing memory dumps to recover sensitive information or understand program behavior. Common tools used for memory forensics include:
@@ -57,11 +57,12 @@ However, in a controlled environment, such as a CTF competition or a lab setup, 
 
 Common tools used for network forensics include:
 - `Wireshark`: A popular network protocol analyzer that allows users to capture and inspect network traffic in real-time or from saved capture files.
+- `tshark`: A command-line network protocol analyzer that provides similar functionality to Wireshark but is designed for use in terminal environments. [TLDR Page](https://tldr.inbrowser.app/pages/linux/tshark)
 - `tcpdump`: A command-line packet analyzer that allows users to capture and analyze network traffic.
 
 ## Steganography
 Steganography challenges involve hiding information within files, images, or other media. Participants must uncover the hidden information using various techniques and tools. Common tools used for steganography include:
-- `steghide`: A command-line tool for embedding and extracting hidden data within various file formats, such as images and audio files.
+- `steghide`: A command-line tool for embedding and extracting hidden data within various file formats, such as images and audio files. [TLDR Page](https://tldr.inbrowser.app/pages/linux/steghide)
 - `stegsolve`: A tool for analyzing images and uncovering hidden information through various filters and transformations.
 - `zsteg`: A tool for detecting and extracting hidden data from images, particularly those using LSB (Least Significant Bit) steganography.
 
